@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    font-family: 'Roboto', sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient(135deg,#1E4E5E,#F8FAFC );
+}
+
+/* Tarjeta */
+
+.card{
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 28px;
+    box-shadow: 0 20px 40px rgba(30, 41, 59, 0.15);
+    overflow: hidden;
+}
+
+/* Cabecera */
+.card-header{
+    background-color: #1E4E5E;
+    color: #ffffff;
+    padding: 45px 30px 35px;
+    text-align: center;
+}
+
+.card-header h1{
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.card-header p{
+    font-size: 15px;
+    line-height: 1.5;
+    color: #e2e8f0;
+}
+
+/* Formulario */
+
+form{
+    padding: 30px;
+}
+
+.form-group{
+    margin-bottom: 18px;
+}
+
+/* Label */
+
+label{
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 7px;
+    color: #1e293b;
+}
+
+/*Input*/
+
+input{
+    width: 100%;
+    padding: 13px 15px;
+    font-size: 15px;
+    background-color: #ffffff;
+    color: #1e293b;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    transition: 0.3s;
+    outline: none;
+}
+
+input::placeholder{
+    color: #94a3b8;
+}
+
+input:focus{
+    border-color: #1E4E5E;
+    box-shadow: 0 0 0 3px rgba(30, 78, 94, 0.10);
+}
+
+/* Boton */
+
+button{
+    width: 100%;
+    height: 46px;
+    background-color: #1e4e5e;
+    color: #ffffff;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+button:hover{
+    background-color: #163b47;
+    transform: translateY(-2px);
+}
+
+/* Login */
+
+.login a{
+    color: #1E4E5E;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.login{
+    margin-top: 22px;
+    text-align: center;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.login a:hover{
+    color: #43B7DE;
+}
+
+/* Responsive */
+
+@media (max-width: 480px){
+    body{
+        padding: 15px;
+    }
+
+    .card-header{
+        padding: 35px 25px 30px;
+    }
+
+    .card-header h1{
+        font-size: 28px;
+    }
+
+    form{
+        padding: 25px 20px;
+    }
+}
